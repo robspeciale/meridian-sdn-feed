@@ -1,10 +1,14 @@
 {
   "addresses_written": false,
-  "checked_at": "2026-11-30T22:02:12Z",
+  "checked_at": "2026-12-02T06:37:26Z",
   "count": 1078,
   "csl_cross_check": {
-    "compared": false,
-    "reason": "ITA CSL JSON unavailable"
+    "compared": true,
+    "csl_count": 1078,
+    "csl_only": 0,
+    "mismatches": 0,
+    "xml_count": 1078,
+    "xml_only": 0
   },
   "ofac_publish_date": "11/23/2026",
   "payload_sha256": "cac95155b0578f1fccd4ba85763e064069f72148aaebf75425ac8c6f63b3c147",
