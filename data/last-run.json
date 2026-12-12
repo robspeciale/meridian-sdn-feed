@@ -1,6 +1,6 @@
 {
-  "addresses_written": true,
-  "checked_at": "2026-12-11T02:23:04Z",
+  "addresses_written": false,
+  "checked_at": "2026-12-12T02:13:04Z",
   "count": 1078,
   "csl_cross_check": {
     "compared": true,
@@ -13,5 +13,5 @@
   "ofac_publish_date": "12/10/2026",
   "payload_sha256": "cac95155b0578f1fccd4ba85763e064069f72148aaebf75425ac8c6f63b3c147",
   "source": "ofac_sdn_xml",
-  "status": "ok"
+  "status": "unchanged"
 }
